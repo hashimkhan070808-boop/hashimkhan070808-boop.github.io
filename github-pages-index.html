@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naming Conventions Cheat Sheet: camelCase, snake_case, kebab-case and When to Use Each</title>
+<meta name="description" content="A practical cheat sheet for camelCase, PascalCase, snake_case, kebab-case and CONSTANT_CASE, with examples from JavaScript, Python, CSS and SQL, and a fast way to convert between them.">
+<style>
+body { font-family: Georgia, serif; line-height: 1.7; color: #222; max-width: 720px; margin: 40px auto; padding: 0 20px; }
+h1 { font-size: 1.9em; line-height: 1.3; }
+h2 { font-size: 1.3em; margin-top: 1.6em; }
+code { background: #f2f2f2; padding: 1px 5px; border-radius: 3px; font-size: 0.92em; }
+table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+th, td { border: 1px solid #ccc; padding: 8px 10px; text-align: left; font-size: 0.95em; }
+.byline { color: #666; font-size: 0.95em; }
+</style>
+</head>
+<body>
+<h1>Naming Conventions Cheat Sheet: camelCase, snake_case, kebab-case and When to Use Each</h1>
+<p class="byline">By Hashim Khan</p>
+
+<p>If you work across more than one language, you already know the small daily friction of naming styles. The same idea gets written five different ways depending on where it lives. A variable that looks perfectly normal in JavaScript looks wrong in Python, and a database column that follows SQL habits will raise eyebrows in a CSS file. None of these styles is better than the others. Each one is simply the local custom of its community, and following the custom makes your code easier for the next person to read.</p>
+
+<p>This cheat sheet is the one I keep in my head when I move between projects. It covers the five styles you will meet most often, where each one belongs, and what to do when a name has to travel from one layer of a project to another.</p>
+
+<h2>camelCase</h2>
+<p>In camelCase the first word stays lowercase and every following word starts with a capital letter, with no spaces or underscores anywhere. Think of <code>userName</code>, <code>totalPrice</code> or <code>getUserById</code>. This is the default style for variables and functions in JavaScript, TypeScript and Java. If you open almost any JavaScript file, camelCase is what you will see, and using anything else will make your code look imported from somewhere else.</p>
+
+<h2>PascalCase</h2>
+<p>PascalCase is camelCase with the first letter also capitalized, like <code>UserProfile</code> or <code>OrderSummary</code>. It is used for things that represent a type or a blueprint rather than a single value: classes in most languages, React components, and C# methods. A quick rule I use is simple. If I can create many of them, it is probably PascalCase. If it is one specific value, it is probably camelCase.</p>
+
+<h2>snake_case</h2>
+<p>snake_case joins lowercase words with underscores, like <code>user_name</code>, <code>total_price</code> or <code>created_at</code>. Python and Ruby use it for variables and functions, and it is also the most common style for database table and column names. When I write SQL, snake_case feels natural because the whole language is usually written in a calm, lowercase voice, and the names match that voice.</p>
+
+<h2>kebab-case</h2>
+<p>kebab-case joins lowercase words with hyphens, like <code>main-header</code>, <code>user-profile-card</code> or <code>my-first-post</code>. You will see it in CSS class names, in HTML attributes, and in URLs. Search engines and humans both read hyphenated URLs easily, which is why a slug like <code>how-to-convert-text</code> is preferred over the same words joined by underscores. One warning: kebab-case cannot be used for variable names in most programming languages, because the hyphen is read as a minus sign.</p>
+
+<h2>CONSTANT_CASE</h2>
+<p>CONSTANT_CASE is uppercase words joined by underscores, like <code>MAX_RETRIES</code>, <code>API_BASE_URL</code> or <code>DATABASE_HOST</code>. It signals a value that is fixed for the life of the program, and it is the universal style for environment variables. When I see CONSTANT_CASE in a file, I know immediately that changing that value is a configuration decision, not a small edit.</p>
+
+<h2>The mix-up problem</h2>
+<p>The trouble starts when a name crosses a border. Your database column is <code>first_name</code>, your API returns <code>firstName</code>, your CSS class is <code>first-name</code>, and your environment variable is <code>FIRST_NAME</code>. All four mean the same thing, but every layer wants its own spelling. Retyping these by hand is slow and error prone, especially with long names where one missed capital letter breaks a build or a query.</p>
+
+<p>For a long time I converted these names manually, and I kept making the same small mistakes. Now I paste the name into a <a href="https://onlineconvertercase.com/">case converter</a> and pick the style I need. When I am moving a Python name into JavaScript, the <a href="https://onlineconvertercase.com/camel-case-converter">camel case converter</a> turns <code>user_profile_image</code> into <code>userProfileImage</code> in one click, and the same tool handles the trip back to snake_case or kebab-case. It runs in the browser, so nothing I paste leaves my machine, which matters when the names come from client work.</p>
+
+<h2>Quick reference</h2>
+<table>
+<tr><th>Style</th><th>Example</th><th>Where it belongs</th></tr>
+<tr><td>camelCase</td><td><code>userName</code></td><td>JavaScript, TypeScript, Java variables and functions</td></tr>
+<tr><td>PascalCase</td><td><code>UserProfile</code></td><td>Classes, React components, C# methods</td></tr>
+<tr><td>snake_case</td><td><code>user_name</code></td><td>Python, Ruby, database columns</td></tr>
+<tr><td>kebab-case</td><td><code>user-profile</code></td><td>CSS classes, URLs, file names</td></tr>
+<tr><td>CONSTANT_CASE</td><td><code>MAX_RETRIES</code></td><td>Constants and environment variables</td></tr>
+</table>
+
+<p>My closing tip is to stop treating these styles as a matter of taste. Pick the style your current layer expects, convert mechanically when a name moves, and spend your attention on the parts of the code that actually need thinking. Naming will never be the hard part of a project again.</p>
+</body>
+</html>
