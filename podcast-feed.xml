@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Case Converter Online - Text Case &amp; Typography</title>
+<link>https://onlineconvertercase.com/</link>
+<description>Short episodes about text case styles, writing and typography tools: uppercase, lowercase, title case, sentence case, camelCase and snake_case, and how to fix text that arrives in the wrong case. Free browser tool, no sign-up, browser-local: https://onlineconvertercase.com/ Title case converter: https://onlineconvertercase.com/title-case-converter</description>
+<language>en</language>
+<itunes:author>Hashim Khan</itunes:author>
+<itunes:owner>
+<itunes:name>Hashim Khan</itunes:name>
+<itunes:email>hashimkhan070808@gmail.com</itunes:email>
+</itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="Technology"/>
+<item>
+<title>Which Case Style Should Your Text Be In?</title>
+<description>Uppercase, lowercase, title case, sentence case, camelCase and snake_case: when each text case style fits, the mistakes that happen in headings, file names and code, and how to fix them without retyping. Try the free case converter, no sign-up, runs in your browser so your text is never uploaded: https://onlineconvertercase.com/ For headings, the title case converter is here: https://onlineconvertercase.com/title-case-converter</description>
+<pubDate>Sun, 28 Dec 2026 13:34:50 GMT</pubDate>
+<guid isPermaLink="false">ep-5402942b-ad7f-4107-894f-3854433d8be3</guid>
+<enclosure url="https://muse.ai/podcasts/media/1366834036509248/da6120b5-83f0-4409-8f5d-dcd0ce8a6993/ep-5402942b-ad7f-4107-894f-3854433d8be3.mp3" length="3779300" type="audio/mpeg"/>
+<itunes:duration>234</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
